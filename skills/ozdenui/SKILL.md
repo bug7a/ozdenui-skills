@@ -1,0 +1,75 @@
+---
+name: ozdenui
+description: Build user interfaces with OzdenUI, the ready components of basic.js (the whole UI in plain JavaScript, no HTML markup, no CSS, no build step), as a web page or web app, a desktop window from Python, Go or Ruby, an app under a Jupyter notebook cell, or a desktop app with Tauri. Use when the user names OzdenUI or basic.js, or the project already uses them (a _basic/ folder, basic.js in a script tag, the ozdenui package, module or gem).
+license: Apache-2.0
+metadata:
+  author: Bugra Ozden
+  homepage: https://bug7a.github.io/js-components/
+---
+
+# OzdenUI
+
+OzdenUI is a kit of ready UI components (lists, tables, trees, side panels, dialogs, fields, charts...) on
+**basic.js**, a small library that builds the whole interface in plain JavaScript. Every kit of the family brings
+its own rules for an AI coding tool, written for the version that is installed. This skill finds the right kit,
+starts the project and sends you to those rules. **Do not write OzdenUI code from memory:** names change between
+versions, and the installed rules are always right for the installed code. When they and this file differ, they win.
+
+## 1. Pick the kit by where the interface runs
+
+| The interface runs... | Start | Its rules |
+|---|---|---|
+| in a browser: a site, a web app, an admin panel, a mobile web app | `npm create basicjs@latest <folder>` | `AGENTS.md` of the new project |
+| in a desktop window of a Python program | `pip install ozdenui` | `python -m ozdenui agents --print` |
+| in a desktop window of a Go program | `go get github.com/bug7a/ozdenui-go` | `go run github.com/bug7a/ozdenui-go/cmd/ozdenui@latest agents --print` |
+| in a desktop window of a Ruby program | `gem install ozdenui` | `ozdenui agents --print` |
+| under a cell of a Jupyter notebook | `pip install ozdenui-jupyter` | `python -m ozdenui_jupyter agents --print` |
+| as a desktop app with an installer (Tauri) | `npm create basicjs@latest <folder> -- --template tauri` | `AGENTS.md` of the new project |
+
+Where the interface runs decides, not the language of the rest of the project: "a browser admin panel for my Python
+API" is the web kit, "a window with a file picker for my Python script" is the Python kit. When it is not clear, ask
+once.
+
+## 2. Start the project
+
+**Web and Tauri**
+
+- `npm create basicjs@latest` stops in a folder that is not empty. When the current folder has files (even only
+  `.claude/` or `.agents/`), make the project in a new subfolder named after the app and work there.
+- A ready template when the request is one of them: `--template shop`, `booking`, `coffee-shop`, `classic`,
+  `starter` (mobile apps), `panel` (an admin panel), `forms` (web forms). `npm create basicjs@latest -- --list`
+  lists them. Anything else: no template; the plain project has every component.
+- A project that already has `_basic/`: do not create a new one. Read its `AGENTS.md`.
+  `npx create-basicjs@latest update` brings a newer kit.
+
+**Python, Go, Ruby, Jupyter**
+
+- Install the package into the project's environment, then run its `agents` command without `--print` once: it
+  writes the rules into `AGENTS.md` (`agents CLAUDE.md`: into that file), so the next session has them too.
+
+## 3. Read the rules, then build
+
+1. Read the whole `AGENTS.md` (or the printed rules) before the first line of code. They name the component for each
+   need, its default look, and the mistakes that are easy to make.
+2. Use a ready component before drawing your own. Web: find it in `_basic/docs/component-index.md`, open the example
+   it lists in `_basic/examples/` and copy its usage.
+3. Build what the user asked for, not a template that is close to it.
+
+## 4. Check what you made
+
+Look at the result before you say it is done; the tools give pictures, so look at them.
+
+- Web: `node _basic/tools/check.js` after every change. It opens the pages at 390 px and 1200 px and lists errors,
+  missing files, cut text and things off the screen. Fix every line, then look at the pictures in `.check/`.
+- Python: `python -m ozdenui look app.py`. Go: `OZDENUI_LOOK=app.png go run .`. Ruby:
+  `OZDENUI_LOOK=app.png ruby app.rb`. Jupyter: `python -m ozdenui_jupyter look notebook.ipynb`.
+- Tell the user how to open it. Web: `npx serve` in the project folder (pages that read files do not work from
+  `file://`); `node _basic/tools/build.js` makes the site to publish in `dist/`.
+
+## Links
+
+- Components and live examples: https://bug7a.github.io/js-components/
+- basic.js: https://bug7a.github.io/basic.js/
+- Python https://bug7a.github.io/ozdenui-python/ · Go https://bug7a.github.io/ozdenui-go/ ·
+  Ruby https://bug7a.github.io/ozdenui-ruby/ · Jupyter https://bug7a.github.io/ozdenui-jupyter/ ·
+  Tauri https://bug7a.github.io/ozdenui-tauri-template/
