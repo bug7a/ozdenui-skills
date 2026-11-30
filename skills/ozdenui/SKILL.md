@@ -34,8 +34,9 @@ once.
 
 **Web and Tauri**
 
-- `npm create basicjs@latest` stops in a folder that is not empty. When the current folder has files (even only
-  `.claude/` or `.agents/`), make the project in a new subfolder named after the app and work there.
+- An empty current folder, or one with only `.git` and the skill (`.claude/`, `.agents/`, `skills-lock.json`):
+  make the project in it, `npm create basicjs@latest .`, so the skill and the project stay together. A folder with
+  other files: the command stops; make the project in a new subfolder named after the app and work there.
 - A ready template when the request is one of them: `--template shop`, `booking`, `coffee-shop`, `classic`,
   `starter` (mobile apps), `panel` (an admin panel), `forms` (web forms). `npm create basicjs@latest -- --list`
   lists them. Anything else: no template; the plain project has every component.
