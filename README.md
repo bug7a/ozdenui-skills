@@ -57,8 +57,11 @@ no other instructions), on 2026-11-30:
 |---|---|---|---|
 | Without the skill | 12.9 min | 112 | $4.11 |
 | With the skill (two runs) | 7.5 min and 8.4 min | 74 and 93 | $2.73 and $2.88 |
+| With the skill, after two fixes (one run) | 4.8 min | 63 | $2.17 |
 
-All three built a working archive. Without the skill the AI first had to find OzdenUI, and a web search for the name
+The last run came after two fixes the first ones showed (create-basicjs 0.1.7): the project now goes into the folder
+that holds the skill, and the page check of the kit no longer flags a search box that is not cut. All four built a
+working archive. Without the skill the AI first had to find OzdenUI, and a web search for the name
 leads to older basic.js packages on npm: it found the current kit only because its search also had the author's name
 in it. One request each: a small test, not a benchmark.
 
