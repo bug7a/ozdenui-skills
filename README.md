@@ -13,6 +13,12 @@ Pick your tool when it asks (Claude Code, Codex, Cursor...). The skill goes into
 your projects. `npx skills` needs Node.js 22.20 or newer; with an older one, copy the folder by hand
 ([Without npx](#without-npx)).
 
+In Claude Code, no Node.js needed: type this in a session (Claude Code 2.1.275 or newer).
+
+```
+/plugin install ozdenui --marketplace bug7a/ozdenui-skills
+```
+
 ## Then ask
 
 > Build an image archive with OzdenUI: collections on the left, the images in the middle, the editable properties of
@@ -67,8 +73,9 @@ in it. One request each: a small test, not a benchmark.
 
 ## Without npx
 
-Claude Code: copy `skills/ozdenui/` into `.claude/skills/` of your project, or into `~/.claude/skills/` for all of
-them. For the other tools, `npx skills add` knows where each one looks.
+Claude Code: the plugin above, or in an older version `/plugin marketplace add bug7a/ozdenui-skills`, then
+`/plugin install ozdenui@ozdenui-skills`. Or copy `skills/ozdenui/` into `.claude/skills/` of your project, or into
+`~/.claude/skills/` for all of them. For the other tools, `npx skills add` knows where each one looks.
 
 ## License
 

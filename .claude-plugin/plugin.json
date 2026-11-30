@@ -1,0 +1,12 @@
+{
+    "name": "ozdenui",
+    "description": "Build user interfaces with OzdenUI, the ready components of basic.js: the whole UI in plain JavaScript, no HTML markup, no CSS, no build step. A web page or app, a desktop window from Python, Go or Ruby, an app under a Jupyter cell, or a desktop app with Tauri.",
+    "author": {
+        "name": "Bugra Ozden",
+        "url": "https://bug7a.github.io/"
+    },
+    "homepage": "https://bug7a.github.io/js-components/",
+    "repository": "https://github.com/bug7a/ozdenui-skills",
+    "license": "Apache-2.0",
+    "keywords": ["ui", "components", "javascript", "basic.js", "ozdenui", "python", "go", "ruby", "jupyter", "tauri"]
+}

@@ -1,0 +1,16 @@
+{
+    "name": "ozdenui-skills",
+    "owner": {
+        "name": "Bugra Ozden",
+        "url": "https://bug7a.github.io/"
+    },
+    "description": "OzdenUI for AI coding tools: build interfaces with the ready components of basic.js.",
+    "plugins": [
+        {
+            "name": "ozdenui",
+            "source": "./",
+            "description": "Build user interfaces with OzdenUI: a web page or app, a desktop window from Python, Go or Ruby, an app under a Jupyter cell, or a desktop app with Tauri.",
+            "category": "development"
+        }
+    ]
+}
