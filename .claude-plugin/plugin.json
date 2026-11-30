@@ -1,5 +1,6 @@
 {
     "name": "ozdenui",
+    "displayName": "OzdenUI",
     "description": "Build user interfaces with OzdenUI, the ready components of basic.js: the whole UI in plain JavaScript, no HTML markup, no CSS, no build step. A web page or app, a desktop window from Python, Go or Ruby, an app under a Jupyter cell, or a desktop app with Tauri. For a coding tool with a terminal (Claude Code): it starts the project with npm or pip and checks the result.",
     "author": {
         "name": "Bugra Ozden",
