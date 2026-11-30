@@ -77,6 +77,16 @@ Claude Code: the plugin above, or in an older version `/plugin marketplace add b
 `/plugin install ozdenui@ozdenui-skills`. Or copy `skills/ozdenui/` into `.claude/skills/` of your project, or into
 `~/.claude/skills/` for all of them. For the other tools, `npx skills add` knows where each one looks.
 
+A Python, Go, Ruby or Jupyter project needs no skill and no Node.js: the kit writes its rules for your AI tool into
+`AGENTS.md` of the project, which is what the skill would send it to.
+
+```sh
+pip install ozdenui && python -m ozdenui agents                    # Python
+pip install ozdenui-jupyter && python -m ozdenui_jupyter agents    # Jupyter
+go run github.com/bug7a/ozdenui-go/cmd/ozdenui@latest agents       # Go
+gem install ozdenui && ozdenui agents                              # Ruby
+```
+
 ## License
 
 [Apache 2.0](LICENSE). Made by Buğra Özden. Developed with the help of Claude Code (Anthropic).
