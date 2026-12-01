@@ -21,6 +21,9 @@ In Claude Code, no Node.js needed: type this in a session (Claude Code 2.1.275 o
 
 ## Then ask
 
+What to say, and what each request gives: **[Requests that work](PROMPTS.md)**. A new project starts with a few
+questions in one round (a template, the look, the screen); the last one lets you turn them off.
+
 > Build an image archive with OzdenUI: collections on the left, the images in the middle, the editable properties of
 > the selected image on the right.
 
@@ -35,9 +38,6 @@ in 7.5 minutes, in an empty folder. Then a second request:
 [![The same archive at phone width: the grid, the collections menu, the properties opened from the bottom](images/archive-phone.jpg)](https://bug7a.github.io/ozdenui-skills/archive-2/)
 
 **[Open it](https://bug7a.github.io/ozdenui-skills/archive-2/)** on a phone, or in a narrow window (4.7 minutes).
-
-More requests that work, and what each one gives: **[PROMPTS.md](PROMPTS.md)**. A new project starts with a few
-questions in one round (a template, the look, the screen); the last one lets you turn them off.
 
 ## What the skill does
 
