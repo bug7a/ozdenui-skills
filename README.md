@@ -39,6 +39,38 @@ in 7.5 minutes, in an empty folder. Then a second request:
 
 **[Open it](https://bug7a.github.io/ozdenui-skills/archive-2/)** on a phone, or in a narrow window (4.7 minutes).
 
+## More examples
+
+Each one from one request in an empty folder, and one answer to the first questions of the skill. The controls are
+ready components (the buttons, the dialogs, the settings); the views are plain basic.js objects (the timer, the cards,
+the 14 squares), as the skill asks.
+
+[![A pomodoro timer, a habit tracker and a page of links, at phone width](https://bug7a.github.io/ozdenui-skills/examples.jpg)](https://bug7a.github.io/ozdenui-skills/pomodoro/)
+
+| Request | Answer | Open it |
+|---|---|---|
+| Build a pomodoro timer web app with OzdenUI. | dark | [Pomodoro](https://bug7a.github.io/ozdenui-skills/pomodoro/) |
+| Build a habit tracker with OzdenUI: my habits in rows, the last 14 days as small squares I can tick, and a way to add a habit. | light, phone first | [Habits](https://bug7a.github.io/ozdenui-skills/habits/) (it starts empty: add a habit) |
+| OzdenUI ile kişisel bir bağlantı sayfası yap: fotoğrafım, adım, kısa bir yazı ve sosyal medya bağlantılarım kartlar halinde. | a green main color, phone first | [Links](https://bug7a.github.io/ozdenui-skills/links/) (the names are placeholders) |
+
+<details>
+<summary>The first questions, as Claude Code asked them for the habit tracker</summary>
+
+> Your request doesn't say where the app should run, so I'll make it a **browser app** unless you'd like something
+> else, such as a desktop window from Python. Before I start, here are a few quick questions. Reply with something
+> like "1A 2B 3A 4A":
+>
+> **1. Where to start:** **A. An empty project with every component (recommended)** · B. A mobile app template:
+> `starter`, `shop`, `booking` or `coffee-shop` · C. An admin panel template (`panel`) · D. A web forms template (`forms`)
+>
+> **2. The look:** **A. Light (recommended)** · B. Dark · Or a main color of your own (a word or a hex code)
+>
+> **3. The screen:** **A. Phone and desktop (recommended)** · B. Phone first · C. Desktop first
+>
+> **4. Next time:** **A. Ask me these questions at every new project (recommended)** · B. Don't ask; decide yourself.
+
+</details>
+
 ## What the skill does
 
 1. **Picks the kit by where the interface runs:**
