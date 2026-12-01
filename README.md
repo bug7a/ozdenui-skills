@@ -22,7 +22,7 @@ In Claude Code, no Node.js needed: type this in a session (Claude Code 2.1.275 o
 ## Then ask
 
 What to say, and what each request gives: **[Requests that work](PROMPTS.md)**. A new project starts with a few
-questions in one round (a template, the look, the screen); the last one lets you turn them off.
+questions in one round (a template, the look, the screen); "no questions" in the request skips them.
 
 > Build an image archive with OzdenUI: collections on the left, the images in the middle, the editable properties of
 > the selected image on the right.
@@ -56,18 +56,19 @@ the 14 squares), as the skill asks.
 <details>
 <summary>The first questions, as Claude Code asked them for the habit tracker</summary>
 
-> Your request doesn't say where the app should run, so I'll make it a **browser app** unless you'd like something
-> else, such as a desktop window from Python. Before I start, here are a few quick questions. Reply with something
-> like "1A 2B 3A 4A":
+> I'll make this a **browser app** with the OzdenUI web kit (the request doesn't mention a desktop program, notebook
+> or installer). Before I set up the project, three quick questions. Reply with something like `1A 2A 3A`:
 >
-> **1. Where to start:** **A. An empty project with every component (recommended)** · B. A mobile app template:
-> `starter`, `shop`, `booking` or `coffee-shop` · C. An admin panel template (`panel`) · D. A web forms template (`forms`)
+> **1. Where to start:** **A. An empty project with every component** *(recommended: a habit grid is its own view, so
+> no template fits closely)* · B. A mobile app template: `shop`, `booking`, `coffee-shop` or `starter` · C. An admin
+> panel (`panel`) · D. Web forms (`forms`)
 >
-> **2. The look:** **A. Light (recommended)** · B. Dark · Or a main color of your own (a word or a hex code)
+> **2. The look:** **A. Light** *(recommended)* · B. Dark · Or a main color of your own (a word or a hex code)
 >
-> **3. The screen:** **A. Phone and desktop (recommended)** · B. Phone first · C. Desktop first
+> **3. The screen:** **A. Phone and desktop** *(recommended)* · B. Phone first · C. Desktop first
 >
-> **4. Next time:** **A. Ask me these questions at every new project (recommended)** · B. Don't ask; decide yourself.
+> You can also change where it runs, for example to a desktop window from Python, Go or Ruby, or a Tauri app with an
+> installer.
 
 </details>
 
@@ -84,7 +85,7 @@ the 14 squares), as the skill asks.
    | under a cell of a Jupyter notebook | [`pip install ozdenui-jupyter`](https://bug7a.github.io/ozdenui-jupyter/) |
    | as a desktop app with an installer | [`npm create basicjs@latest -- --template tauri`](https://bug7a.github.io/ozdenui-tauri-template/) |
 
-2. **Asks first, for a new project:** up to four questions in one round, only what the request leaves open.
+2. **Asks first, for a new project:** up to three questions in one round, only what the request leaves open.
 3. **Starts the project** with the kit's own starter, in a new folder when the current one is not empty.
 4. **Sends the AI to the rules of the installed version** (`AGENTS.md` of the project, or the kit's `agents --print`).
    The skill holds no copy of them, so it stays right when the kit changes.

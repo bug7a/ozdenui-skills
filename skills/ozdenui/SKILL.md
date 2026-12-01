@@ -47,12 +47,6 @@ options show them what the kit can do. Not for a change in a project that exists
 | 1 | Where to start (web) | A. An empty project, with every component · B. A mobile app template: `shop`, `booking`, `coffee-shop`, `starter` (tabs, pages, a side menu) · C. An admin panel (`panel`) · D. Web forms (`forms`) |
 | 2 | The look | A. Light · B. Dark · C. Follows the system (Python, Go, Ruby, Jupyter) · or a main color of their own (a word or a hex code) |
 | 3 | The screen (web) | A. Phone and desktop · B. Phone first · C. Desktop first |
-| 4 | Next time | A. Ask me at every new project · B. Do not ask: decide yourself |
-
-- 4B: save it where your coding tool keeps the user's instructions for every project (Claude Code:
-  `~/.claude/CLAUDE.md`; Codex: `~/.codex/AGENTS.md`), as one line: `OzdenUI: start a new project without the first
-  questions; decide yourself.` Tell the user the file and the line: they delete the line to be asked again. A tool
-  with no such file: tell the user to add the line to their own rules.
 
 ## 3. Start the project
 

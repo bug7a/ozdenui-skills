@@ -30,13 +30,13 @@ A request that names no place is a web project too; the first questions say so, 
 
 ## The first questions
 
-A new project starts with up to four questions in one round: a template, the look, the screen, and whether to ask
-next time. The request skips the ones it answers ("a dark booking app").
+A new project starts with up to three questions in one round: a template, the look and the screen. The request
+skips the ones it answers ("a dark booking app").
 
 | Say | You get |
 |---|---|
 | "no questions", "decide yourself" | No questions this time: the recommended answers, named in the report |
-| "Do not ask: decide yourself" (the last question) | No questions at the next new projects either: one line in the rules of your tool, which you can delete |
+| "OzdenUI: no first questions" in the rules of your tool (`CLAUDE.md`, `AGENTS.md`) | No questions at any new project |
 
 A run with no one to answer (`claude -p`, `codex exec`, a script) looks like a chat to the AI: put "no questions" into
 its request, or it stops at the questions.
