@@ -52,14 +52,22 @@ once.
 
 1. Read the whole `AGENTS.md` (or the printed rules) before the first line of code. They name the component for each
    need, its default look, and the mistakes that are easy to make.
-2. Use a ready component before drawing your own. Web: find it in `_basic/docs/component-index.md`, open the example
-   it lists in `_basic/examples/` and copy its usage.
+2. Pick the piece for each part: **a component for a control, plain objects for the view.** A ready component for
+   what has behavior that is hard to get right: a field to type in, a choice from a list, a dialog, a bubble, tabs, a
+   table to sort and filter, a list with selection and keys, a date or a color picker, a page that scrolls. Its
+   keys, focus and states are done and tested (web: find it in `_basic/docs/component-index.md`, open the example it
+   lists in `_basic/examples/` and copy its usage). Plain basic.js objects (`Box`, `Label`, `Icon`, the groups) for
+   the rest: the layout, cards, headers, texts and pictures, a view of the project's own, things repeated many
+   times. They are lighter and take any look. A component that needs many style keys to look as the page wants is
+   the wrong piece: draw that part with plain objects. A plain object that can be pressed gets what a button has:
+   the role of a button, a place in the Tab order, Enter and Space, a hover and a press look.
 3. Build what the user asked for, not a template that is close to it.
 4. Make it fast, and let it answer the hand. What is repeated many times (cards, tiles, a button in every row) is
    made once: a search or a filter hides and shows it, a tab shows a view made once. Hundreds of the same button are
-   a light object of your own (web: a group with an icon and a label, its hover and press in one CSS rule), not the
-   kit's full button. Tiles and cards that open something show the mouse and the press: a hover color, a small grow,
-   a small press-in, about 0.2 s. When the installed rules name a way for these, follow them.
+   a light button (the kit's own when its rules name one, or a group with an icon and a label, its hover and press
+   in one CSS rule), not the kit's full button. Tiles and cards that open something show the mouse and the press:
+   a hover color, a small grow, a small press-in, about 0.2 s. When the installed rules name a way for these, follow
+   them.
 
 ## 4. Check what you made
 
