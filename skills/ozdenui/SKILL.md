@@ -55,6 +55,11 @@ once.
 2. Use a ready component before drawing your own. Web: find it in `_basic/docs/component-index.md`, open the example
    it lists in `_basic/examples/` and copy its usage.
 3. Build what the user asked for, not a template that is close to it.
+4. Make it fast, and let it answer the hand. What is repeated many times (cards, tiles, a button in every row) is
+   made once: a search or a filter hides and shows it, a tab shows a view made once. Hundreds of the same button are
+   a light object of your own (web: a group with an icon and a label, its hover and press in one CSS rule), not the
+   kit's full button. Tiles and cards that open something show the mouse and the press: a hover color, a small grow,
+   a small press-in, about 0.2 s. When the installed rules name a way for these, follow them.
 
 ## 4. Check what you made
 
