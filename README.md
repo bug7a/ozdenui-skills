@@ -83,7 +83,7 @@ A Python, Go, Ruby or Jupyter project needs no skill and no Node.js: the kit wri
 ```sh
 pip install ozdenui && python -m ozdenui agents                    # Python
 pip install ozdenui-jupyter && python -m ozdenui_jupyter agents    # Jupyter
-go run github.com/bug7a/ozdenui-go/cmd/ozdenui@latest agents       # Go
+go get github.com/bug7a/ozdenui-go && go run github.com/bug7a/ozdenui-go/cmd/ozdenui agents   # Go
 gem install ozdenui && ozdenui agents                              # Ruby
 ```
 

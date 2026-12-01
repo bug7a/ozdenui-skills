@@ -21,7 +21,7 @@ versions, and the installed rules are always right for the installed code. When 
 |---|---|---|
 | in a browser: a site, a web app, an admin panel, a mobile web app | `npm create basicjs@latest <folder>` | `AGENTS.md` of the new project |
 | in a desktop window of a Python program | `pip install ozdenui` | `python -m ozdenui agents --print` |
-| in a desktop window of a Go program | `go get github.com/bug7a/ozdenui-go` | `go run github.com/bug7a/ozdenui-go/cmd/ozdenui@latest agents --print` |
+| in a desktop window of a Go program | `go get github.com/bug7a/ozdenui-go` | `go run github.com/bug7a/ozdenui-go/cmd/ozdenui agents --print` (the version in `go.mod`) |
 | in a desktop window of a Ruby program | `gem install ozdenui` | `ozdenui agents --print` |
 | under a cell of a Jupyter notebook | `pip install ozdenui-jupyter` | `python -m ozdenui_jupyter agents --print` |
 | as a desktop app with an installer (Tauri) | `npm create basicjs@latest <folder> -- --template tauri` | `AGENTS.md` of the new project |
