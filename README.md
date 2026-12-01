@@ -36,6 +36,9 @@ in 7.5 minutes, in an empty folder. Then a second request:
 
 **[Open it](https://bug7a.github.io/ozdenui-skills/archive-2/)** on a phone, or in a narrow window (4.7 minutes).
 
+More requests that work, and what each one gives: **[PROMPTS.md](PROMPTS.md)**. A new project starts with a few
+questions in one round (a template, the look, the screen); the last one lets you turn them off.
+
 ## What the skill does
 
 1. **Picks the kit by where the interface runs:**
@@ -49,10 +52,11 @@ in 7.5 minutes, in an empty folder. Then a second request:
    | under a cell of a Jupyter notebook | [`pip install ozdenui-jupyter`](https://bug7a.github.io/ozdenui-jupyter/) |
    | as a desktop app with an installer | [`npm create basicjs@latest -- --template tauri`](https://bug7a.github.io/ozdenui-tauri-template/) |
 
-2. **Starts the project** with the kit's own starter, in a new folder when the current one is not empty.
-3. **Sends the AI to the rules of the installed version** (`AGENTS.md` of the project, or the kit's `agents --print`).
+2. **Asks first, for a new project:** up to four questions in one round, only what the request leaves open.
+3. **Starts the project** with the kit's own starter, in a new folder when the current one is not empty.
+4. **Sends the AI to the rules of the installed version** (`AGENTS.md` of the project, or the kit's `agents --print`).
    The skill holds no copy of them, so it stays right when the kit changes.
-4. **Has it check the result:** the pages at 390 px and 1200 px, or a picture of the window, before it says "done".
+5. **Has it check the result:** the pages at 390 px and 1200 px, or a picture of the window, before it says "done".
 
 ## Does it help?
 

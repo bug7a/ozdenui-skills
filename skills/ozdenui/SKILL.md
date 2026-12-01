@@ -28,16 +28,39 @@ versions, and the installed rules are always right for the installed code. When 
 
 Where the interface runs decides, not the language of the rest of the project: "a browser admin panel for my Python
 API" is the web kit, "a window with a file picker for my Python script" is the Python kit. When it is not clear, ask
-once.
+it first, alone: the questions of step 2 depend on it.
 
-## 2. Start the project
+## 2. Ask first: a new project only
+
+Before you start a new project, ask the user a few questions in one round: the project fits them better, and the
+options show them what the kit can do. Not for a change in a project that exists.
+
+- Ask only what the request leaves open ("a dark booking app" answers 1 and 2). Ask nothing when the user's
+  instructions (your tool gave them to you already: do not look for the file) or the request say so, or when you know
+  that no one can answer: take the recommended answers and name them in your report.
+- One round: with the question tool of your coding tool when it has one, else as a numbered list in your message (the
+  user answers "1A 2B"), then wait for the answer. A is the recommended option; say so.
+
+| | Question | Options |
+|---|---|---|
+| 1 | Where to start (web) | A. An empty project, with every component · B. A mobile app template: `shop`, `booking`, `coffee-shop`, `starter` (tabs, pages, a side menu) · C. An admin panel (`panel`) · D. Web forms (`forms`) |
+| 2 | The look | A. Light · B. Dark · C. Follows the system (Python, Go, Ruby, Jupyter) · or a main color of their own (a word or a hex code) |
+| 3 | The screen (web) | A. Phone and desktop · B. Phone first · C. Desktop first |
+| 4 | Next time | A. Ask me at every new project · B. Do not ask: decide yourself |
+
+- 4B: save it where your coding tool keeps the user's instructions for every project (Claude Code:
+  `~/.claude/CLAUDE.md`; Codex: `~/.codex/AGENTS.md`), as one line: `OzdenUI: start a new project without the first
+  questions; decide yourself.` Tell the user the file and the line: they delete the line to be asked again. A tool
+  with no such file: tell the user to add the line to their own rules.
+
+## 3. Start the project
 
 **Web and Tauri**
 
 - An empty current folder, or one with only `.git` and the skill (`.claude/`, `.agents/`, `skills-lock.json`):
   make the project in it, `npm create basicjs@latest .`, so the skill and the project stay together. A folder with
   other files: the command stops; make the project in a new subfolder named after the app and work there.
-- A ready template when the request is one of them: `--template shop`, `booking`, `coffee-shop`, `classic`,
+- A ready template when the request is one of them, or the user chose one: `--template shop`, `booking`, `coffee-shop`, `classic`,
   `starter` (mobile apps), `panel` (an admin panel), `forms` (web forms). `npm create basicjs@latest -- --list`
   lists them. Anything else: no template; the plain project has every component.
 - A project that already has `_basic/`: do not create a new one. Read its `AGENTS.md`.
@@ -48,7 +71,7 @@ once.
 - Install the package into the project's environment, then run its `agents` command without `--print` once: it
   writes the rules into `AGENTS.md` (`agents CLAUDE.md`: into that file), so the next session has them too.
 
-## 3. Read the rules, then build
+## 4. Read the rules, then build
 
 1. Read the whole `AGENTS.md` (or the printed rules) before the first line of code. They name the component for each
    need, its default look, and the mistakes that are easy to make.
@@ -69,7 +92,7 @@ once.
    Tiles and cards that open something show the mouse and the press: a hover color, a small grow, a small press-in,
    about 0.2 s. When the installed rules name a way for these, follow them.
 
-## 4. Check what you made
+## 5. Check what you made
 
 Look at the result before you say it is done; the tools give pictures, so look at them.
 
@@ -79,6 +102,9 @@ Look at the result before you say it is done; the tools give pictures, so look a
   `OZDENUI_LOOK=app.png ruby app.rb`. Jupyter: `python -m ozdenui_jupyter look notebook.ipynb`.
 - Tell the user how to open it. Web: `npx serve` in the project folder (pages that read files do not work from
   `file://`); `node _basic/tools/build.js` makes the site to publish in `dist/`.
+- At the end of the first job of a new project, two short lines more: the ready components you used, by name (so the
+  user learns them), and the guide of requests that work for the next ones:
+  https://github.com/bug7a/ozdenui-skills/blob/main/PROMPTS.md
 
 ## Links
 
