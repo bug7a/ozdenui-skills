@@ -63,11 +63,11 @@ once.
    the role of a button, a place in the Tab order, Enter and Space, a hover and a press look.
 3. Build what the user asked for, not a template that is close to it.
 4. Make it fast, and let it answer the hand. What is repeated many times (cards, tiles, a button in every row) is
-   made once: a search or a filter hides and shows it, a tab shows a view made once. Hundreds of the same button are
-   a light button (the kit's own when its rules name one, or a group with an icon and a label, its hover and press
-   in one CSS rule), not the kit's full button. Tiles and cards that open something show the mouse and the press:
-   a hover color, a small grow, a small press-in, about 0.2 s. When the installed rules name a way for these, follow
-   them.
+   made once: a search or a filter hides and shows it, and a view opened again is shown, not made again (unless its
+   content must be fresh at every open). Hundreds of the same button are a light button (the kit's own when its rules
+   name one, or a group with an icon and a label, its hover and press in one CSS rule), not the kit's full button.
+   Tiles and cards that open something show the mouse and the press: a hover color, a small grow, a small press-in,
+   about 0.2 s. When the installed rules name a way for these, follow them.
 
 ## 4. Check what you made
 
