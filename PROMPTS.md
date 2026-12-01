@@ -26,6 +26,7 @@ them: the AI picks the components, and names them when the first job is done.
 | "a desktop app with an installer" | A Tauri app |
 
 Where the interface runs decides, not the language of the rest: "a browser panel for my Python API" is a web project.
+A request that names no place is a web project too; the first questions say so, and you can change it in your answer.
 
 ## The first questions
 

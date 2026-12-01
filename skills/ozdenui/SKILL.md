@@ -27,8 +27,9 @@ versions, and the installed rules are always right for the installed code. When 
 | as a desktop app with an installer (Tauri) | `npm create basicjs@latest <folder> -- --template tauri` | `AGENTS.md` of the new project |
 
 Where the interface runs decides, not the language of the rest of the project: "a browser admin panel for my Python
-API" is the web kit, "a window with a file picker for my Python script" is the Python kit. When it is not clear, ask
-it first, alone: the questions of step 2 depend on it.
+API" is the web kit, "a window with a file picker for my Python script" is the Python kit. A request that names no
+place (no desktop program, script, notebook or installer) is a browser app: take the web kit and say so in the
+questions of step 2, so the user can change it in the same answer.
 
 ## 2. Ask first: a new project only
 
