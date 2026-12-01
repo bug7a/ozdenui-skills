@@ -19,6 +19,8 @@ In Claude Code, no Node.js needed: type this in a session (Claude Code 2.1.275 o
 /plugin install ozdenui --marketplace bug7a/ozdenui-skills
 ```
 
+[![Three apps the skill made from one request each: a pomodoro timer, a habit tracker and a page of links](https://bug7a.github.io/ozdenui-skills/examples-strip.jpg)](#more-examples)
+
 ## Then ask
 
 What to say, and what each request gives: **[Requests that work](PROMPTS.md)**. A new project starts with a few
