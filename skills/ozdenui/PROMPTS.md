@@ -59,11 +59,10 @@ look. Ask for a ready component when you want one ("the cards as an ItemList").
 When no param or style does it, Claude makes a copy of the component in `app/comp/`, with a new name. The kit in
 `_basic/` never changes, so an update can not break the app.
 
-## Check, open, publish, update
+## Check, open, publish
 
 | Say | You get |
 |---|---|
 | "check it" | The pages at 390 px and 1200 px: errors, missing files, cut texts, and pictures in `.check/` |
 | "how do I open it" | `node _basic/tools/serve.js` in the project folder |
 | "publish it", "make the site" | The ready site in `dist/` (`node _basic/tools/build.js`) |
-| "update OzdenUI in this project" | The kit of the installed plugin in `_basic/` |

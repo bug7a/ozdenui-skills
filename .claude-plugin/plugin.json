@@ -1,8 +1,8 @@
 {
     "name": "ozdenui",
     "displayName": "OzdenUI",
-    "version": "1.0.2",
-    "description": "Build web pages and web apps with OzdenUI, the ready components of basic.js: the whole UI in plain JavaScript, no HTML markup, no CSS, no build step. The kit, its documents and a page check are inside the plugin: it downloads nothing and sends nothing.",
+    "version": "1.1.0",
+    "description": "Build web pages and web apps with OzdenUI, the ready components of basic.js: the whole UI in plain JavaScript, no HTML markup, no CSS, no build step. The plugin is a guide for Claude, only texts: the rules, the choice of components and the looks. You set up the kit in your project first, from its own page.",
     "author": {
         "name": "Bugra Ozden",
         "url": "https://bug7a.github.io/"
