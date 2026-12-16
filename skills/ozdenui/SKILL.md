@@ -44,10 +44,11 @@ Before you start a new project, ask the user two questions in one round. Not for
 data on a screen. When people work in the app, mostly on a computer (it manages data: customers, orders, stock, a
 database; an admin panel, a dashboard, an editor), C is the recommended answer of question 1: say so with that reason
 in a few words. "Dark" or "light" in the request does not answer it: still offer C, in that tone. When no one can
-answer, take A (or the tone of the request) and name C in your report. For a landing page, a shop, a game or a phone
-app leave C out, in the questions and in the report: its controls are small for a finger. The
-rules of the project say how each look is used; the user was asked here, so do not ask for the look again when you
-read them.
+answer, take C for such an app (light, or the tone of the request), and say in your report why and that the default
+look is bigger and softer. For any other app take A, or the tone of the request. For a landing page, a shop, a game or
+a phone app leave C out, in the questions and in the report: its controls are small for a finger. The rules of the
+project say how each look is used: the look is chosen here, so do not ask for it or choose it again when you read
+them.
 
 ## 2. Start the project
 
