@@ -45,8 +45,17 @@ options show them what the kit can do. Not for a change in a project that exists
 | | Question | Options |
 |---|---|---|
 | 1 | Where to start (web) | A. An empty project, with every component · B. A mobile app template: `shop`, `booking`, `coffee-shop`, `starter` (tabs, pages, a side menu) · C. An admin panel (`panel`) · D. Web forms (`forms`) |
-| 2 | The look | A. Light · B. Dark · C. Follows the system (Python, Go, Ruby, Jupyter) · or a main color of their own (a word or a hex code) |
+| 2 | The look | A. Light · B. Dark · C. Follows the system (Python, Go, Ruby, Jupyter) · D. Minimal, light or dark (web: the dark one also in four colored themes: Night blue, Warm brown, Forest green, Deep teal) · or a main color of their own (a word or a hex code; on the web it comes with the minimal look) |
 | 3 | The screen (web) | A. Phone and desktop · B. Phone first · C. Desktop first |
+
+**Minimal** is the second look of the kit: small controls and thin lines, every component drawn as one family, more
+data on a screen. When people work in the app, mostly on a computer (it manages data: customers, orders, stock, a
+database; an admin panel, a dashboard, an editor), D is the recommended answer of question 2: say so with that reason
+in a few words. "Dark" or "light" in the request does not answer it: still offer D, in that tone. When no one can
+answer, take A (or the tone of the request) and name D in your report. For a landing page, a shop, a game or a phone
+app leave D out, in the questions and in the report: its controls are small for a finger. The
+`AGENTS.md` of a web project says how each look is used; the user was asked here, so do not ask for the look again when
+you read it.
 
 ## 3. Start the project
 
@@ -59,7 +68,9 @@ options show them what the kit can do. Not for a change in a project that exists
   `starter` (mobile apps), `panel` (an admin panel), `forms` (web forms). `npm create basicjs@latest -- --list`
   lists them. Anything else: no template; the plain project has every component.
 - A project that already has `_basic/`: do not create a new one. Read its `AGENTS.md`.
-  `npx create-basicjs@latest update` brings a newer kit.
+  `npx create-basicjs@latest update` brings a newer kit. When it writes `AGENTS.new.md`, the `AGENTS.md` of the
+  project still has the rules of the old kit: take the new rules into it, keep what the user wrote there, then delete
+  `AGENTS.new.md`.
 
 **Python, Go, Ruby, Jupyter**
 
@@ -73,8 +84,8 @@ options show them what the kit can do. Not for a change in a project that exists
 2. Pick the piece for each part: **a component for a control, plain objects for the view.** A ready component for
    what has behavior that is hard to get right: a field to type in, a choice from a list, a dialog, a bubble, tabs, a
    table to sort and filter, a list with selection and keys, a date or a color picker, a page that scrolls. Its
-   keys, focus and states are done and tested (web: find it in `_basic/docs/component-index.md`, open the example it
-   lists in `_basic/examples/` and copy its usage). Plain basic.js objects (`Box`, `Label`, `Icon`, the groups) for
+   keys, focus and states are done and tested (web: find it in `_basic/docs/component-index.md`, read its
+   `_basic/docs/api/<name>.md` for the params, and copy the usage of its example in `_basic/examples/`). Plain basic.js objects (`Box`, `Label`, `Icon`, the groups) for
    the rest: the layout, cards, headers, texts and pictures, a view of the project's own, things repeated many
    times. They are lighter and take any look. A component that needs many style keys to look as the page wants is
    the wrong piece: draw that part with plain objects. A plain object that can be pressed gets what a button has:
@@ -95,8 +106,8 @@ Look at the result before you say it is done; the tools give pictures, so look a
   missing files, cut text and things off the screen. Fix every line, then look at the pictures in `.check/`.
 - Python: `python -m ozdenui look app.py`. Go: `OZDENUI_LOOK=app.png go run .`. Ruby:
   `OZDENUI_LOOK=app.png ruby app.rb`. Jupyter: `python -m ozdenui_jupyter look notebook.ipynb`.
-- Tell the user how to open it. Web: `npx serve` in the project folder (pages that read files do not work from
-  `file://`); `node _basic/tools/build.js` makes the site to publish in `dist/`.
+- Tell the user how to open it. Web: `node _basic/tools/serve.js` in the project folder (pages that read files do not
+  work from `file://`; a project made before December 2026 has no `serve.js`: `npx serve`); `node _basic/tools/build.js` makes the site to publish in `dist/`.
 - At the end of the first job of a new project, two short lines more: the ready components you used, by name (so the
   user learns them), and the guide of requests that work for the next ones:
   https://github.com/bug7a/ozdenui-skills/blob/main/PROMPTS.md

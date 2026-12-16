@@ -46,9 +46,11 @@ its request, or it stops at the questions.
 | Say | You get |
 |---|---|
 | "dark" | The dark look of every component |
-| "a green main color", "#2A78D6 as the main color" | The main actions and marks in that color |
+| "a green main color", "#2A78D6 as the main color" | The main actions and marks in that color; on the web with the small minimal look |
 | "like this picture: reference.png" | It reads the picture and makes the part look like it |
-| "minimal", "follows the system" (Python, Go, Ruby, Jupyter) | A small look made of lines; light or dark as the computer is |
+| "minimal" | A small look made of lines, good for an app that manages data |
+| "minimal, the night blue theme" (web) | The minimal look on a colored dark ground: Night blue, Warm brown, Forest green, Deep teal |
+| "follows the system" (Python, Go, Ruby, Jupyter) | Light or dark, as the computer is |
 
 ## The parts
 
@@ -92,7 +94,7 @@ When no param or style does it, the AI makes its own copy of the component in `a
 | Say | You get |
 |---|---|
 | "check it" | The pages at 390 px and 1200 px: errors, missing files, cut texts, and pictures in `.check/` |
-| "how do I open it" | `npx serve` in the project folder |
+| "how do I open it" | `node _basic/tools/serve.js` in the project folder |
 | "publish it", "make the site" | The ready site in `dist/` (`node _basic/tools/build.js`) |
-| "update OzdenUI" | A newer kit in `_basic/` (`npx create-basicjs@latest update`) |
+| "update OzdenUI" | A newer kit in `_basic/` and its new rules in `AGENTS.md` (`npx create-basicjs@latest update`) |
 | "show me the window" (Python, Go, Ruby, Jupyter) | A picture of the window, made by the kit |
