@@ -34,6 +34,7 @@ them. The skill is used when you name OzdenUI or basic.js, or when the project a
 | `scripts/project.js` copies the kit into the project folder. It stops when the folder has other files | A new project |
 | `scripts/project.js` replaces the `_basic/` folder of the project with a newer kit, and no other file | Only when you ask for an update |
 | `_basic/tools/check.js` opens the pages of your project in your own Chrome or Edge, in the background, with an empty temporary profile, and writes pictures of them to `.check/` in the project | After Claude changes the app |
+| `_basic/tools/api.js` prints the document of a component of the kit | While Claude writes the app |
 | `_basic/tools/serve.js` serves the project folder at `127.0.0.1`, so only your computer can open it | When you want to open the app |
 | `_basic/tools/build.js` writes the site to publish into `dist/` in the project | When you want to publish |
 

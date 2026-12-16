@@ -45,8 +45,9 @@ data on a screen. When people work in the app, mostly on a computer (it manages 
 database; an admin panel, a dashboard, an editor), C is the recommended answer of question 1: say so with that reason
 in a few words. "Dark" or "light" in the request does not answer it: still offer C, in that tone. When no one can
 answer, take A (or the tone of the request) and name C in your report. For a landing page, a shop, a game or a phone
-app leave C out and do not mention it: its controls are small for a finger. The rules of the project say how each look
-is used; the user was asked here, so do not ask for the look again when you read them.
+app leave C out, in the questions and in the report: its controls are small for a finger. The
+rules of the project say how each look is used; the user was asked here, so do not ask for the look again when you
+read them.
 
 ## 2. Start the project
 
@@ -70,10 +71,10 @@ node "${CLAUDE_SKILL_DIR}/scripts/project.js" new .
 2. Pick the piece for each part: **a component for a control, plain objects for the view.** A ready component for what
    has behavior that is hard to get right: a field to type in, a choice from a list, a dialog, a bubble, tabs, a table
    to sort and filter, a list with selection and keys, a date or a color picker, a page that scrolls. Its keys, focus
-   and states are done and tested: find it in `_basic/docs/component-index.md`, read its `_basic/docs/api/<name>.md`
-   for the params, and copy the usage of its example in `_basic/examples/`. Plain basic.js objects (`Box`, `Label`,
-   `Icon`, the groups) for the rest: the layout, cards, headers, texts and pictures, a view of the project's own,
-   things repeated many times.
+   and states are done and tested: find it in `_basic/docs/component-index.md`, read its document for the params
+   (`node _basic/tools/api.js <name>`, more than one name in one command), and copy the usage of its example in
+   `_basic/examples/`. Plain basic.js objects (`Box`, `Label`, `Icon`, the groups) for the rest: the layout, cards,
+   headers, texts and pictures, a view of the project's own, things repeated many times.
 3. Build what the user asked for, not an example that is close to it.
 
 ## 4. Check what you made

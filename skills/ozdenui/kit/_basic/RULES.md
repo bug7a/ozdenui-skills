@@ -13,7 +13,7 @@ This is a web app made with **basic.js**: the whole interface is built in plain 
 
 1. Read `_basic/docs/basic-js-core.md` and `_basic/docs/basic-js-code-rules.md`.
 2. **A component for a control, plain objects for the view.** A control with behavior that is hard to get right (a field, a choice, a dialog, a bubble, tabs, a table, a list with selection and keys, a picker, a page that scrolls): find its ready component in `_basic/docs/component-index.md`; its keys, focus and states are done and tested. The rest (the layout, cards, headers, texts, pictures, a view of the project's own, things repeated many times): plain basic.js objects, `Box`, `Label`, `Icon`, `HGroup` / `VGroup`. They are lighter and take any look. A component that needs many `style` keys to look as the page wants is the wrong piece: draw that part with plain objects. A plain object that can be pressed: `clickable: 1`, `cursor: "pointer"`, `role: "button"`, `tabIndex: 0`, Enter / Space in `on("keydown")`, and a look under the mouse (or a `LightButton`).
-3. **For a component: read `_basic/docs/api/<name>.md` before you use it** (Ex: `_basic/docs/api/select-box.md`): the files it needs, its params with their defaults, its setters, its style packages, its notes and a usage, in about 4 KB. Never invent a param. Its source in `_basic/comp/` is many times longer: open it only to make your own version. For a whole page with it, open an example of its list in `_basic/examples/`: the examples use the same paths as `index.htm`, so their code works in this project as it is.
+3. **For a component: read its document before you use it: `node _basic/tools/api.js <name>`** (Ex: `node _basic/tools/api.js select-box text-field`; the texts are in `_basic/docs/api/`, one file for each group): the files it needs, its params with their defaults, its setters, its style packages, its notes and a usage, in about 4 KB. Never invent a param. Its source in `_basic/comp/` is many times longer: open it only to make your own version. For a whole page with it, open an example of its list in `_basic/examples/`: the examples use the same paths as `index.htm`, so their code works in this project as it is.
 4. **A new app that people work in (it manages data, an admin panel, a dashboard, an editor): suggest the minimal look to the user before the first screen.** "The look" below says when, what to ask and how it is used.
 
 More: `_basic/docs/basic-js-components.md` (how a component is made), `_basic/docs/component-template.js` (a starting point), `_basic/docs/handbook/` (every object and property), `_basic/docs/what-is-new.md`.
@@ -31,7 +31,7 @@ Pages load the source files (`name.js`). Components have no `.min.js` files.
 
 ## A component that lacks something
 
-First look in `_basic/docs/api/name.md`: a param, an event (Ex: `onCellCreate`) or a `style` key may do it already. When the part is a view, not a control, it is often simpler to draw it with plain objects. When it is a control and none of them does it, make your own version of the component, and add the feature there:
+First look in its document (`node _basic/tools/api.js <name>`): a param, an event (Ex: `onCellCreate`) or a `style` key may do it already. When the part is a view, not a control, it is often simpler to draw it with plain objects. When it is a control and none of them does it, make your own version of the component, and add the feature there:
 
 1. Copy `_basic/comp/tiny-table.js` to `app/comp/tiny-table-plus.js` (a name that says what it adds).
 2. In the copy, replace the name everywhere: `TinyTable` → `TinyTablePlus` (this also renames `TinyTableDefaults` and `TinyTable.styles`).
@@ -56,7 +56,7 @@ Never change the file in `_basic/`: an update replaces it. Your copy keeps worki
 - A Box of your own that scrolls uses `scrollY: 1` / `scrollX: 1`, never `overflow` in `css`.
 - Use the props of basic.js (`color`, `textColor`, `round`, `border`), not `elem.style`.
 - **An object made after `start()` (a new row of a list, the answer to a click) needs `createIn(box, function () { ... })`.** Without it the object goes onto `page`, not into your list: over the top left corner of the page, or outside the screen. Nothing warns you.
-- **Change a component with its setter, not with its property:** `button.setTone("cyan")`, `button.setLabelText("Save")`. `button.tone = "cyan"` keeps the value but the screen stays the same. The setters are in the "Functions" line of `_basic/docs/api/name.md`. The basic objects are the other way: `label.text = "Saved"`, `box.color = "white"`.
+- **Change a component with its setter, not with its property:** `button.setTone("cyan")`, `button.setLabelText("Save")`. `button.tone = "cyan"` keeps the value but the screen stays the same. The setters are in the "Functions" line of its document. The basic objects are the other way: `label.text = "Saved"`, `box.color = "white"`.
 - **`text` is HTML.** What a person typed or a server sent (a name, a message, a task) goes in with `plainText`: `Label({ plainText: task.text })`, `label.plainText = task.text`. In `text`, a typed `<b>` changes the page, and an `<img onerror=...>` runs as code. The text params of the components are plain text already.
 - Do not name your helpers like basic.js globals (`Box`, `Label`, `random`...). Keep them on an object: `App.createRow()`.
 - Do not write a closing script tag as plain text inside an inline script.
@@ -130,8 +130,8 @@ DataTable({ styleName: theme.styleName, columns: [{ key: "name", title: "Name" }
 Label({ text: "12 records", fontSize: 13, textColor: theme.colors.softText }); // your own objects: theme.colors
 ```
 
-  All its colors are in `_basic/docs/api/minimal-themes.md`, a page with it in `_basic/examples/minimal-themes.htm`.
-  - **A component whose "Style packages" line (`_basic/docs/api/name.md`) has no `minimal`** (`LeftMenu`, `SearchResults`, `TinySelect`...) does not match the others. (The fields made from `TextField` have it.) Take one that has it (a side menu: `ItemList` or `TreeView`; a choice: `SelectBox`), or draw that part with plain objects in the colors above.
+  All its colors: `node _basic/tools/api.js minimal-themes`, a page with it in `_basic/examples/minimal-themes.htm`.
+  - **A component whose "Style packages" line (in its document) has no `minimal`** (`LeftMenu`, `SearchResults`, `TinySelect`...) does not match the others. (The fields made from `TextField` have it.) Take one that has it (a side menu: `ItemList` or `TreeView`; a choice: `SelectBox`), or draw that part with plain objects in the colors above.
 - **A main color of the user's own** ("a green main color", `#1F7A5C`): the tones of the default look are fixed colors, so take the minimal look of the kit (small, made of lines) in that color. Load `_basic/comp/minimal-accent.js` after the other components, then:
 
 ```javascript
