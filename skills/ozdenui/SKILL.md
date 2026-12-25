@@ -85,7 +85,7 @@ it.
 2. Pick the piece for each part: **a component for a control, plain objects for the view.** A ready component for
    what has behavior that is hard to get right: a field to type in, a choice from a list, a dialog, a bubble, tabs, a
    table to sort and filter, a list with selection and keys, a date or a color picker, a page that scrolls. Its
-   keys, focus and states are done and tested (web: find it in `_basic/docs/component-index.md`, read its
+   keys, focus and states are done and tested (web and Tauri: find it in `_basic/docs/component-index.md`, read its
    `_basic/docs/api/<name>.md` for the params, and copy the usage of its example in `_basic/examples/`). Plain basic.js objects (`Box`, `Label`, `Icon`, the groups) for
    the rest: the layout, cards, headers, texts and pictures, a view of the project's own, things repeated many
    times. They are lighter and take any look. A component that needs many style keys to look as the page wants is
@@ -105,8 +105,13 @@ Look at the result before you say it is done; the tools give pictures, so look a
 
 - Web: `node _basic/tools/check.js` after every change. It opens the pages at 390 px and 1200 px and lists errors,
   missing files, cut text and things off the screen. Fix every line, then look at the pictures in `.check/`.
+- Tauri: `node _basic/tools/check.js` too (the page with its sample data, at the sizes of its window), then `cargo test`
+  and the window check of its `AGENTS.md`: only the real window shows that the page and Rust understand each other.
 - Python: `python -m ozdenui look app.py`. Go: `OZDENUI_LOOK=app.png go run .`. Ruby:
   `OZDENUI_LOOK=app.png ruby app.rb`. Jupyter: `python -m ozdenui_jupyter look notebook.ipynb`.
+- **Say that something works only when you tried it.** A picture shows the look, not what a click does. Do every verb of
+  the request once, as the user will (sort, search, save, delete...), and look at what changed. In your report, name
+  what you did not try.
 - Tell the user how to open it. Web: `node _basic/tools/serve.js` in the project folder (pages that read files do not
   work from `file://`; a project made before December 2026 has no `serve.js`: `npx serve`); `node _basic/tools/build.js` makes the site to publish in `dist/`.
 - At the end of the first job of a new project, two short lines more: the ready components you used, by name (so the
